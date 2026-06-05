@@ -1,2 +1,1 @@
 # Ansiedade
-ATACK DoS
